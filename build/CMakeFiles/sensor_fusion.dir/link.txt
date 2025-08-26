@@ -1,0 +1,2 @@
+/usr/bin/ar qc libsensor_fusion.a CMakeFiles/sensor_fusion.dir/src/fusion/fusion_engine.cpp.o CMakeFiles/sensor_fusion.dir/src/sensors/fake_gps_sensor.cpp.o CMakeFiles/sensor_fusion.dir/src/sensors/fake_imu_sensor.cpp.o CMakeFiles/sensor_fusion.dir/src/sensors/fake_temp_sensor.cpp.o
+/usr/bin/ranlib libsensor_fusion.a

@@ -1,0 +1,19 @@
+Start testing: Aug 26 17:16 +03
+----------------------------------------------------------
+1/1 Testing: basic_tests
+1/1 Test: basic_tests
+Command: "/Users/nachz/Desktop/aselsan projects/cpp-sensor-fusion/build/basic_tests"
+Directory: /Users/nachz/Desktop/aselsan projects/cpp-sensor-fusion/build
+"basic_tests" start time: Aug 26 17:16 +03
+Output:
+----------------------------------------------------------
+basic_tests: OK
+<end of output>
+Test time =   2.40 sec
+----------------------------------------------------------
+Test Passed.
+"basic_tests" end time: Aug 26 17:16 +03
+"basic_tests" time elapsed: 00:00:02
+----------------------------------------------------------
+
+End testing: Aug 26 17:16 +03
